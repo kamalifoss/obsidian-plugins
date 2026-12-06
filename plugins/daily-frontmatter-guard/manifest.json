@@ -1,0 +1,10 @@
+{
+  "id": "daily-frontmatter-guard",
+  "name": "Daily Frontmatter Guard",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Keep daily note frontmatter aligned with the canonical journal template.",
+  "author": "kamalifoss",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}

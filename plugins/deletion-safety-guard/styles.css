@@ -1,0 +1,7 @@
+.deletion-safety-path {
+  overflow-wrap: anywhere;
+  padding: 10px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  font-weight: 600;
+}

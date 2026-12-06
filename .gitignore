@@ -1,0 +1,26 @@
+# Local secrets and configuration
+.env
+*.env
+.env.*
+!.env.example
+config.json
+auth_token
+.ssh/
+*.pem
+*.key
+
+# Local app state and build products
+data/
+logs/
+*.log
+output/
+backups/
+archives/
+.DS_Store
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+*.app/
+data.json
+agent-icons/

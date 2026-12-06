@@ -1,0 +1,9 @@
+{
+  "id": "agent-client-tab-status",
+  "name": "Agent Client 标签状态",
+  "version": "1.1.1",
+  "minAppVersion": "1.11.4",
+  "description": "在右侧栏标签上显示 Agent Client 会话的运行、完成和待处理状态。",
+  "author": "kamalifoss",
+  "isDesktopOnly": true
+}

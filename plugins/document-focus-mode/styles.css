@@ -1,0 +1,29 @@
+body.document-focus-mode-active .workspace-ribbon,
+body.document-focus-mode-active .status-bar,
+body.document-focus-mode-active .workspace-sidedock-vault-profile,
+body.document-focus-mode-active .sidebar-toggle-button {
+  display: none !important;
+}
+
+body.document-focus-mode-active .workspace {
+  padding-left: 0 !important;
+}
+
+body.document-focus-mode-active .workspace-leaf-content[data-type="markdown"] .markdown-source-view.mod-cm6.is-readable-line-width .cm-sizer,
+body.document-focus-mode-active .workspace-leaf-content[data-type="markdown"] .markdown-preview-view.is-readable-line-width .markdown-preview-sizer {
+  max-width: min(1120px, calc(100vw - 112px)) !important;
+}
+
+body.document-focus-mode-active .workspace-leaf-content[data-type="markdown"] .view-header {
+  opacity: 0.18;
+  transition: opacity 120ms ease;
+}
+
+body.document-focus-mode-active .workspace-leaf-content[data-type="markdown"] .view-header:hover,
+body.document-focus-mode-active .workspace-leaf-content[data-type="markdown"] .view-header:focus-within {
+  opacity: 1;
+}
+
+body.document-focus-mode-active .document-focus-mode-ribbon-button {
+  color: var(--interactive-accent);
+}

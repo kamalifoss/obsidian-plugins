@@ -1,0 +1,9 @@
+{
+  "id": "deletion-safety-guard",
+  "name": "删除安全保护",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "删除前分级确认，保护附件、文件夹和批量删除。",
+  "author": "kamalifoss",
+  "isDesktopOnly": true
+}

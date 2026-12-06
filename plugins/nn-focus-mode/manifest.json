@@ -1,0 +1,9 @@
+{
+  "id": "nn-focus-mode",
+  "name": "Notebook Navigator Focus Mode",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "When expanding a folder in Notebook Navigator, dim all other folders to reduce visual clutter.",
+  "author": "kamalifoss",
+  "isDesktopOnly": false
+}

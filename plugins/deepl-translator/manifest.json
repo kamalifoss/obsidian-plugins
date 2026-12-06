@@ -1,0 +1,9 @@
+{
+  "id": "deepl-translator",
+  "name": "DeepL 翻译",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "使用 DeepL 翻译选中文字或整篇笔记，结果显示在弹窗中",
+  "author": "kamalifoss",
+  "isDesktopOnly": true
+}

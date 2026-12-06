@@ -1,0 +1,44 @@
+.workspace-tab-header > .agent-client-tab-status-mark {
+  position: absolute;
+  inset-block-start: -1px;
+  inset-inline-start: calc(50% + 5px);
+  inline-size: 8px;
+  block-size: 8px;
+  box-sizing: border-box;
+  border-radius: 50%;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.agent-client-tab-status-mark[data-state="running"] {
+  color: #e3684e;
+  background: var(--background-secondary);
+  border: 1.5px solid color-mix(in srgb, currentColor 30%, var(--background-secondary));
+  border-top-color: currentColor;
+  border-right-color: currentColor;
+  animation: agent-client-tab-status-spin 850ms linear infinite;
+}
+
+.agent-client-tab-status-mark[data-state="complete"],
+.agent-client-tab-status-mark[data-state="unread"] {
+  box-shadow: 0 0 0 1px var(--background-secondary);
+}
+
+.agent-client-tab-status-mark[data-state="complete"] {
+  background: #299b62;
+}
+
+.agent-client-tab-status-mark[data-state="unread"] {
+  background: #efbb38;
+  border: 1px solid #997019;
+}
+
+@keyframes agent-client-tab-status-spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .agent-client-tab-status-mark[data-state="running"] {
+    animation: none;
+  }
+}

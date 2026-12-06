@@ -1,0 +1,10 @@
+/* Prefix only the active branch's own header; React keeps ownership of its text. */
+.agent-client-is-branch .agent-client-chat-view-header-title::before,
+.agent-client-is-branch .agent-client-agent-label::before,
+.agent-client-is-branch .agent-client-agent-selector::before {
+  content: "【分支】";
+  color: var(--text-accent);
+  font-weight: 650;
+  white-space: nowrap;
+  margin-inline-end: 0.3em;
+}

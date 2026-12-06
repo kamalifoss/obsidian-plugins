@@ -1,0 +1,9 @@
+{
+  "id": "document-focus-mode",
+  "name": "Document Focus Mode",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "One-click document focus mode with Ribbon entry and Escape-to-exit behavior.",
+  "author": "kamalifoss",
+  "isDesktopOnly": false
+}

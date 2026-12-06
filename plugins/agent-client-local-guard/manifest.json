@@ -1,0 +1,10 @@
+{
+  "id": "agent-client-local-guard",
+  "name": "Agent Client Local Guard",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Keeps generic Agent Client sidebar icons consistent across tab refreshes.",
+  "author": "kamalifoss",
+  "authorUrl": "",
+  "isDesktopOnly": true
+}

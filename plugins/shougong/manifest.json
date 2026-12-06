@@ -1,0 +1,9 @@
+{
+  "id": "shougong",
+  "name": "收工键",
+  "version": "1.0.0",
+  "minAppVersion": "1.12.0",
+  "description": "为当前笔记、窗口和 Agent Client 对话留一个存档，下次一键接回。",
+  "author": "kamalifoss",
+  "isDesktopOnly": true
+}

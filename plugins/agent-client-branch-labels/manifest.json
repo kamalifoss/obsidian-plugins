@@ -1,0 +1,9 @@
+{
+  "id": "agent-client-branch-labels",
+  "name": "Agent Client 分支中文标记",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "将分支会话标题统一为【分支】，并在当前分支聊天顶部显示标记。",
+  "author": "kamalifoss",
+  "isDesktopOnly": true
+}

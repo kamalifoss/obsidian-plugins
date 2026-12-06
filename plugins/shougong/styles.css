@@ -1,0 +1,57 @@
+.shougong-status {
+  display: inline-flex;
+  gap: 4px;
+  align-items: center;
+  cursor: pointer;
+}
+.shougong-status svg { width: 13px; height: 13px; }
+.shougong-modal { width: min(620px, 94vw); }
+.shougong-modal .modal-content { padding-top: 3px; }
+.shougong-actions {
+  display: flex;
+  gap: 8px;
+  margin: 3px 0 15px;
+}
+.shougong-actions .mod-cta {
+  background: #cfeae4;
+  color: #1f4b46;
+}
+.shougong-actions .mod-cta:hover { background: #bfe3dc; color: #1f4b46; }
+.shougong-list { display: grid; gap: 7px; max-height: 53vh; overflow: auto; }
+.shougong-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 10px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 8px;
+}
+.shougong-row > div { flex: 1; min-width: 0; }
+.shougong-row button { white-space: nowrap; }
+.shougong-row strong { overflow-wrap: anywhere; }
+.shougong-muted { color: var(--text-muted); font-size: var(--font-ui-small); }
+.shougong-summary { margin-top: 3px; overflow-wrap: anywhere; }
+.shougong-fallback {
+  position: absolute;
+  bottom: 12px;
+  left: 10px;
+  right: 10px;
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  padding: 9px;
+  color: var(--text-normal);
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 8px;
+}
+.shougong-float {
+  position: fixed;
+  z-index: 34;
+  max-width: 235px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.shougong-history { max-height: 65vh; overflow: auto; }

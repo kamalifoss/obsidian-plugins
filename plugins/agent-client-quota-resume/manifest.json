@@ -1,0 +1,9 @@
+{
+  "id": "agent-client-quota-resume",
+  "name": "Agent Client 额度续跑",
+  "version": "1.0.0",
+  "minAppVersion": "1.11.4",
+  "description": "在 Codex 五小时额度重置后继续被中断的 Agent Client 任务。",
+  "author": "kamalifoss",
+  "isDesktopOnly": true
+}

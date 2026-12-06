@@ -1,0 +1,17 @@
+.deepl-modal .deepl-result {
+    white-space: pre-wrap;
+    max-height: 60vh;
+    overflow-y: auto;
+    line-height: 1.7;
+    padding: 12px;
+    background: var(--background-secondary);
+    border-radius: 6px;
+    margin-bottom: 16px;
+    font-size: 0.95em;
+}
+
+.deepl-modal .deepl-btn-row {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+}
